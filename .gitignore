@@ -1,0 +1,17 @@
+# Dependencies
+/node_modules/
+
+# Authentication files
+/credentials.json
+/spotify-credentials.txt
+/tidal-credentials.txt
+/tokens.csv
+
+# Data output directory
+/data/
+
+# Execution logs
+log_*.txt
+
+# Cache files
+.eslintcache
